@@ -4,8 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Entrená a tu ritmo en 1001 Concept Gym, Santa Cruz de la Sierra.">
-  <meta name="theme-color" content="#142b4e">
+  <meta name="theme-color" content="#0e223e">
+  <meta property="og:title" content="Inicio | 1001 Concept Gym">
+  <meta property="og:description" content="Entrená a tu ritmo en 1001 Concept Gym, Santa Cruz de la Sierra.">
+  <meta property="og:url" content="https://miguelrtx.github.io/gym-RT/">
+  <meta property="og:type" content="website">
   <title>Inicio | 1001 Concept Gym</title>
+  <link rel="canonical" href="https://miguelrtx.github.io/gym-RT/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
@@ -18,29 +24,47 @@
       </a>
       <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false" hidden>Menú</button>
       <nav id="menu" class="site-nav" aria-label="Navegación principal">
-      <a href="index.html" aria-current="page">Inicio</a>
-      <a href="gimnasio.html">Gimnasio</a>
-      <a href="suplementos.html">Suplementos</a>
-      <a href="contacto.html">Contacto</a>
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="gimnasio.html">Gimnasio</a>
+        <a href="suplementos.html">Suplementos</a>
+        <a href="contacto.html">Contacto</a>
       </nav>
     </div>
   </header>
-  <main id="contenido">
-<section class="hero">
-  <div class="wrap hero-content">
-    <p class="eyebrow">Santa Cruz de la Sierra</p>
-    <h1>Entrená<br><span>A tu ritmo.</span></h1>
-    <p>Conocé el 1001 Concept Gym y explorá el catálogo de suplementos Dragon Pharma.</p>
-    <div class="actions">
-      <a class="button" href="gimnasio.html">Conocer el gym</a>
-      <a class="button button-ghost" href="suplementos.html">Ver suplementos</a>
-    </div>
-  </div>
-</section>
-<section class="wrap section feature-grid" aria-label="Explorá el 1001">
-  <a class="card feature" href="gimnasio.html"><div><h2>El gimnasio</h2><p>Conocé el espacio y planificá tu visita.</p></div><span aria-hidden="true">↗</span></a>
-  <a class="card feature" href="suplementos.html"><div><h2>Dragon Pharma</h2><p>Encontrá proteínas, creatina y preentrenos.</p></div><span aria-hidden="true">↗</span></a>
-</section>
+  <main id="contenido" tabindex="-1">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Santa Cruz de la Sierra</p>
+          <h1>Entrená<br><span>a tu ritmo.</span></h1>
+          <p class="lead">Conocé el 1001 Concept Gym y explorá la línea de suplementos Dragon Pharma.</p>
+          <div class="actions">
+            <a class="button button-bright" href="gimnasio.html">Conocer el gimnasio <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="suplementos.html">Ver suplementos</a>
+          </div>
+        </div>
+        <figure class="hero-image">
+          <img src="assets/inicio.webp" width="576" height="1024" alt="Zona de pesas y máquinas del 1001 Concept Gym" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+    <section class="wrap section">
+      <h2 class="section-title">Explorá el 1001</h2>
+      <div class="quick-grid">
+        <a class="card shortcut" href="gimnasio.html">
+          <img src="assets/gimnasio.webp" width="768" height="1024" alt="" loading="lazy">
+          <div class="shortcut-body"><div><h3>El gimnasio</h3><p>Fuerza, cardio y primera visita.</p></div><span aria-hidden="true">↗</span></div>
+        </a>
+        <a class="card shortcut" href="suplementos.html">
+          <div class="shortcut-products">
+            <img src="assets/isophorm.webp" width="177" height="302" alt="" loading="lazy">
+            <img src="assets/creatina.webp" width="277" height="302" alt="" loading="lazy">
+            <img src="assets/mr-veinz.webp" width="276" height="302" alt="" loading="lazy">
+          </div>
+          <div class="shortcut-body"><div><h3>Dragon Pharma</h3><p>Proteína, creatina y preentreno.</p></div><span aria-hidden="true">↗</span></div>
+        </a>
+      </div>
+    </section>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">
