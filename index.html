@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Entrená a tu ritmo en 1001 Concept Gym, Santa Cruz de la Sierra.">
+  <meta name="description" content="Planes, horarios y suplementos de 1001 Concept Gym en Santa Cruz de la Sierra.">
   <meta name="theme-color" content="#0e223e">
   <meta property="og:title" content="Inicio | 1001 Concept Gym">
-  <meta property="og:description" content="Entrená a tu ritmo en 1001 Concept Gym, Santa Cruz de la Sierra.">
+  <meta property="og:description" content="Planes, horarios y suplementos de 1001 Concept Gym en Santa Cruz de la Sierra.">
   <meta property="og:url" content="https://miguelrtx.github.io/gym-RT/">
   <meta property="og:type" content="website">
   <title>Inicio | 1001 Concept Gym</title>
@@ -25,9 +25,10 @@
       <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false" hidden>Menú</button>
       <nav id="menu" class="site-nav" aria-label="Navegación principal">
         <a href="index.html" aria-current="page">Inicio</a>
-        <a href="gimnasio.html">Gimnasio</a>
+        <a href="planes.html">Planes y precios</a>
+        <a href="clases.html">Clases y Horarios</a>
         <a href="suplementos.html">Suplementos</a>
-        <a href="contacto.html">Contacto</a>
+        <a href="contacto.html">Contactos</a>
       </nav>
     </div>
   </header>
@@ -35,42 +36,54 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Santa Cruz de la Sierra</p>
+          <p class="eyebrow">1001 Concept Gym · Santa Cruz</p>
           <h1>Entrená<br><span>a tu ritmo.</span></h1>
-          <p class="lead">Conocé el 1001 Concept Gym y explorá la línea de suplementos Dragon Pharma.</p>
+          <p class="lead">Elegí tu plan y descubrí los espacios de fuerza, cardio y entrenamiento funcional del 1001.</p>
           <div class="actions">
-            <a class="button button-bright" href="gimnasio.html">Conocer el gimnasio <span aria-hidden="true">↗</span></a>
-            <a class="button button-ghost" href="suplementos.html">Ver suplementos</a>
+            <a class="button button-bright" href="planes.html">Ver planes y precios <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="clases.html">Clases y horarios</a>
           </div>
         </div>
         <figure class="hero-image">
-          <img src="assets/inicio.webp" width="576" height="1024" alt="Zona de pesas y máquinas del 1001 Concept Gym" fetchpriority="high">
+          <img src="assets/cardio-gym.svg" width="345" height="233" alt="Máquinas de cardio bajo las luces azules del 1001 Concept Gym" fetchpriority="high">
         </figure>
       </div>
     </section>
-    <section class="wrap section">
-      <h2 class="section-title">Explorá el 1001</h2>
-      <div class="quick-grid">
-        <a class="card shortcut" href="gimnasio.html">
-          <img src="assets/gimnasio.webp" width="768" height="1024" alt="" loading="lazy">
-          <div class="shortcut-body"><div><h3>El gimnasio</h3><p>Fuerza, cardio y primera visita.</p></div><span aria-hidden="true">↗</span></div>
-        </a>
-        <a class="card shortcut" href="suplementos.html">
-          <div class="shortcut-products">
-            <img src="assets/isophorm.webp" width="177" height="302" alt="" loading="lazy">
-            <img src="assets/creatina.webp" width="277" height="302" alt="" loading="lazy">
-            <img src="assets/mr-veinz.webp" width="276" height="302" alt="" loading="lazy">
-          </div>
-          <div class="shortcut-body"><div><h3>Dragon Pharma</h3><p>Proteína, creatina y preentreno.</p></div><span aria-hidden="true">↗</span></div>
-        </a>
+    <section class="home-quick" aria-label="Accesos rápidos">
+      <div class="wrap three-grid">
+        <a href="planes.html"><strong>Planes</strong><span>Desde Bs 70 por sesión <span aria-hidden="true">↗</span></span></a>
+        <a href="clases.html"><strong>Entrenamiento funcional</strong><span>De lunes a viernes <span aria-hidden="true">↗</span></span></a>
+        <a href="suplementos.html"><strong>Dragon Pharma</strong><span>Ver catálogo <span aria-hidden="true">↗</span></span></a>
       </div>
     </section>
+    <section class="wrap section gallery">
+      <h2 class="section-title">Conocé el gimnasio</h2>
+      <div class="quick-grid">
+        <figure class="card gallery-card">
+          <a href="assets/fuerza-gym.svg" data-gallery-photo>
+            <img src="assets/fuerza-gym.svg" width="349" height="426" alt="Estructura y zona de fuerza del 1001" loading="lazy">
+            <span>Ver zona de fuerza <span aria-hidden="true">⤢</span></span>
+          </a>
+        </figure>
+        <figure class="card gallery-card">
+          <a href="assets/cardio-gym.svg" data-gallery-photo>
+            <img src="assets/cardio-gym.svg" width="345" height="233" alt="Zona de cardio iluminada en azul" loading="lazy">
+            <span>Ver zona de cardio <span aria-hidden="true">⤢</span></span>
+          </a>
+        </figure>
+      </div>
+    </section>
+    <dialog class="photo-dialog" aria-label="Vista de imagen">
+      <form method="dialog"><button class="button" autofocus>Cerrar</button></form>
+      <img src="assets/gimnasio.webp" alt="" loading="lazy" width="768" height="1024">
+      <p class="photo-caption"></p>
+    </dialog>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <strong>1001 Concept Gym</strong>
       <span>Santa Cruz de la Sierra, Bolivia</span>
-      <a href="contacto.html">Contacto</a>
+      <a href="contacto.html">Contactos</a>
     </div>
   </footer>
 </body>

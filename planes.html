@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es-BO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Consultá los cinco planes y precios en bolivianos de 1001 Concept Gym.">
+  <meta name="theme-color" content="#0e223e">
+  <meta property="og:title" content="Planes y precios | 1001 Concept Gym">
+  <meta property="og:description" content="Consultá los cinco planes y precios en bolivianos de 1001 Concept Gym.">
+  <meta property="og:url" content="https://miguelrtx.github.io/gym-RT/planes.html">
+  <meta property="og:type" content="website">
+  <title>Planes y precios | 1001 Concept Gym</title>
+  <link rel="canonical" href="https://miguelrtx.github.io/gym-RT/planes.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="1001 Concept Gym, inicio">
+        <strong>1001</strong><span>Concept<br>Gym</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false" hidden>Menú</button>
+      <nav id="menu" class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="planes.html" aria-current="page">Planes y precios</a>
+        <a href="clases.html">Clases y Horarios</a>
+        <a href="suplementos.html">Suplementos</a>
+        <a href="contacto.html">Contactos</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" tabindex="-1">
+    <section class="wrap section">
+      <p class="eyebrow">Membresías</p>
+      <h1>Planes y <span>precios.</span></h1>
+      <p class="lead">Elegí la duración que te convenga y consultá en recepción para inscribirte.</p>
+      <div class="plan-grid" aria-label="Precios en bolivianos">
+        <article class="card plan-card" id="plan-sesion">
+          <h2>Sesión</h2>
+          <p class="plan-price"><span>Bs</span> 70</p>
+          <p>Una visita</p>
+          <a class="button button-outline" href="https://wa.me/59162001326?text=Hola%2C+quisiera+informaci%C3%B3n+sobre+el+plan+Sesi%C3%B3n+del+1001+Concept+Gym+%28Bs+70%29." aria-label="Consultar plan Sesión por WhatsApp">Consultar <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="card plan-card" id="plan-semanal">
+          <h2>Semanal</h2>
+          <p class="plan-price"><span>Bs</span> 200</p>
+          <p>Una semana</p>
+          <a class="button button-outline" href="https://wa.me/59162001326?text=Hola%2C+quisiera+informaci%C3%B3n+sobre+el+plan+Semanal+del+1001+Concept+Gym+%28Bs+200%29." aria-label="Consultar plan Semanal por WhatsApp">Consultar <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="card plan-card" id="plan-medio-mes">
+          <h2>Medio mes</h2>
+          <p class="plan-price"><span>Bs</span> 270</p>
+          <p>Medio mes</p>
+          <a class="button button-outline" href="https://wa.me/59162001326?text=Hola%2C+quisiera+informaci%C3%B3n+sobre+el+plan+Medio+mes+del+1001+Concept+Gym+%28Bs+270%29." aria-label="Consultar plan Medio mes por WhatsApp">Consultar <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="card plan-card plan-main" id="plan-mensual">
+          <h2>Mensual</h2>
+          <p class="plan-price"><span>Bs</span> 350</p>
+          <p>Un mes</p>
+          <a class="button button-bright" href="https://wa.me/59162001326?text=Hola%2C+quisiera+informaci%C3%B3n+sobre+el+plan+Mensual+del+1001+Concept+Gym+%28Bs+350%29." aria-label="Consultar plan Mensual por WhatsApp">Consultar <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="card plan-card" id="plan-trimestral">
+          <h2>Trimestral</h2>
+          <p class="plan-price"><span>Bs</span> 960</p>
+          <p>Tres meses</p>
+          <a class="button button-outline" href="https://wa.me/59162001326?text=Hola%2C+quisiera+informaci%C3%B3n+sobre+el+plan+Trimestral+del+1001+Concept+Gym+%28Bs+960%29." aria-label="Consultar plan Trimestral por WhatsApp">Consultar <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <section class="card plan-picker" hidden>
+        <div>
+          <h2>Elegí un plan</h2>
+          <p>Seleccioná una opción para ver el total y consultar por WhatsApp.</p>
+        </div>
+        <label>Duración
+          <select id="plan-select">
+            <option value="sesion" data-price="70" data-link="https://wa.me/59162001326?text=Hola%2C+quisiera+informaci%C3%B3n+sobre+el+plan+Sesi%C3%B3n+del+1001+Concept+Gym+%28Bs+70%29.">Sesión</option>
+            <option value="semanal" data-price="200" data-link="https://wa.me/59162001326?text=Hola%2C+quisiera+informaci%C3%B3n+sobre+el+plan+Semanal+del+1001+Concept+Gym+%28Bs+200%29.">Semanal</option>
+            <option value="medio-mes" data-price="270" data-link="https://wa.me/59162001326?text=Hola%2C+quisiera+informaci%C3%B3n+sobre+el+plan+Medio+mes+del+1001+Concept+Gym+%28Bs+270%29.">Medio mes</option>
+            <option value="mensual" data-price="350" data-link="https://wa.me/59162001326?text=Hola%2C+quisiera+informaci%C3%B3n+sobre+el+plan+Mensual+del+1001+Concept+Gym+%28Bs+350%29.">Mensual</option>
+            <option value="trimestral" data-price="960" data-link="https://wa.me/59162001326?text=Hola%2C+quisiera+informaci%C3%B3n+sobre+el+plan+Trimestral+del+1001+Concept+Gym+%28Bs+960%29.">Trimestral</option>
+          </select>
+        </label>
+        <p class="picker-total" id="plan-total" role="status"></p>
+        <a class="button" id="plan-whatsapp" href="https://wa.me/59162001326">Consultar por WhatsApp <span aria-hidden="true">↗</span></a>
+      </section>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <strong>1001 Concept Gym</strong>
+      <span>Santa Cruz de la Sierra, Bolivia</span>
+      <a href="contacto.html">Contactos</a>
+    </div>
+  </footer>
+</body>
+</html>

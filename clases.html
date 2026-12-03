@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es-BO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Horarios de entrenamiento funcional y de apertura de 1001 Concept Gym en hora de Bolivia.">
+  <meta name="theme-color" content="#0e223e">
+  <meta property="og:title" content="Clases y Horarios | 1001 Concept Gym">
+  <meta property="og:description" content="Horarios de entrenamiento funcional y de apertura de 1001 Concept Gym en hora de Bolivia.">
+  <meta property="og:url" content="https://miguelrtx.github.io/gym-RT/clases.html">
+  <meta property="og:type" content="website">
+  <title>Clases y Horarios | 1001 Concept Gym</title>
+  <link rel="canonical" href="https://miguelrtx.github.io/gym-RT/clases.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="1001 Concept Gym, inicio">
+        <strong>1001</strong><span>Concept<br>Gym</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false" hidden>Menú</button>
+      <nav id="menu" class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="planes.html">Planes y precios</a>
+        <a href="clases.html" aria-current="page">Clases y Horarios</a>
+        <a href="suplementos.html">Suplementos</a>
+        <a href="contacto.html">Contactos</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" tabindex="-1">
+    <section class="wrap section">
+      <p class="eyebrow">Entrenamiento</p>
+      <h1>Clases y <span>horarios.</span></h1>
+      <p class="lead">Consultá los turnos de funcional y el horario general de ingreso al gimnasio.</p>
+      <div class="schedule-grid">
+        <div class="schedule-content">
+          <section class="card schedule-card">
+            <div class="schedule-heading">
+              <h2>Horario del gimnasio</h2>
+              <p class="open-status" id="gym-status" hidden></p>
+            </div>
+            <dl class="opening-hours">
+              <div><dt>Lunes a viernes</dt><dd><time datetime="06:00">06:00</time>–<time datetime="22:30">22:30</time></dd></div>
+              <div><dt>Sábado</dt><dd><time datetime="08:00">08:00</time>–<time datetime="20:00">20:00</time></dd></div>
+              <div><dt>Domingo</dt><dd><time datetime="08:00">08:00</time>–<time datetime="14:00">14:00</time></dd></div>
+            </dl>
+            <p class="credit">Hora de Bolivia.</p>
+          </section>
+          <section class="card schedule-card">
+            <h2>Entrenamiento funcional</h2>
+            <p>Lunes a viernes.</p>
+            <label class="day-picker" hidden>Ver día
+              <select id="schedule-day">
+            <option value="lunes" data-open="06:00" data-close="22:30">Lunes</option>
+            <option value="martes" data-open="06:00" data-close="22:30">Martes</option>
+            <option value="miércoles" data-open="06:00" data-close="22:30">Miércoles</option>
+            <option value="jueves" data-open="06:00" data-close="22:30">Jueves</option>
+            <option value="viernes" data-open="06:00" data-close="22:30">Viernes</option>
+            <option value="sábado" data-open="08:00" data-close="20:00">Sábado</option>
+            <option value="domingo" data-open="08:00" data-close="14:00">Domingo</option>
+              </select>
+            </label>
+            <p id="day-message" role="status" hidden></p>
+            <ul id="functional-slots" class="time-list" aria-label="Turnos de entrenamiento funcional">
+              <li><time datetime="06:00">06:00</time><span aria-hidden="true">–</span><time datetime="07:00">07:00</time></li>
+              <li><time datetime="07:00">07:00</time><span aria-hidden="true">–</span><time datetime="08:00">08:00</time></li>
+              <li><time datetime="08:00">08:00</time><span aria-hidden="true">–</span><time datetime="09:00">09:00</time></li>
+              <li><time datetime="12:30">12:30</time><span aria-hidden="true">–</span><time datetime="13:30">13:30</time></li>
+              <li><time datetime="17:30">17:30</time><span aria-hidden="true">–</span><time datetime="18:30">18:30</time></li>
+            </ul>
+          </section>
+        </div>
+        <figure class="poster">
+          <a href="assets/horario-funcional.svg" data-gallery-photo>
+            <img src="assets/horario-funcional.svg" width="696" height="873" alt="Afiche oficial de horarios de entrenamiento funcional del 1001 Concept Gym">
+            <span>Ampliar afiche <span aria-hidden="true">⤢</span></span>
+          </a>
+        </figure>
+      </div>
+    </section>
+    <dialog class="photo-dialog" aria-label="Vista de imagen">
+      <form method="dialog"><button class="button" autofocus>Cerrar</button></form>
+      <img src="assets/gimnasio.webp" alt="" loading="lazy" width="768" height="1024">
+      <p class="photo-caption"></p>
+    </dialog>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <strong>1001 Concept Gym</strong>
+      <span>Santa Cruz de la Sierra, Bolivia</span>
+      <a href="contacto.html">Contactos</a>
+    </div>
+  </footer>
+</body>
+</html>
