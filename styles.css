@@ -144,7 +144,7 @@ figcaption { display: flex; align-items: center; justify-content: space-between;
 .site-nav { gap: clamp(.8rem, 2.3vw, 1.9rem); }
 .site-nav a { white-space: nowrap; }
 .hero-grid { grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr); }
-.hero-image img { aspect-ratio: 1.42; object-position: center; }
+.hero-image img { aspect-ratio: 1.42; object-position: center 62%; }
 .hero-image { border-color: #7cabca; box-shadow: 14px 14px 0 #5bd1ff27; }
 .home-quick { background: #d9edf9; border-bottom: 1px solid var(--line); }
 .home-quick .three-grid { gap: .8rem; padding-block: .9rem; }
@@ -152,10 +152,10 @@ figcaption { display: flex; align-items: center; justify-content: space-between;
 .home-quick a:hover { background: var(--paper); }
 .home-quick a > span { font-size: .86rem; color: var(--blue); }
 .gallery-card { overflow: hidden; }
-.gallery-card a, .poster a { display: block; text-decoration: none; }
+.gallery-card a { display: block; text-decoration: none; }
 .gallery-card img { width: 100%; height: auto; aspect-ratio: 1.65; object-fit: cover; object-position: center; transition: filter .18s; }
 .gallery-card a:hover img { filter: brightness(1.1); }
-.gallery-card a > span, .poster a > span { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .9rem 1rem; font-weight: 750; color: var(--blue); }
+.gallery-card a > span { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .9rem 1rem; font-weight: 750; color: var(--blue); }
 .photo-caption { margin-top: .6rem; color: var(--muted); }
 .plan-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .8rem; }
 .plan-card { display: flex; flex-direction: column; align-items: start; padding: clamp(.85rem, 1.8vw, 1.35rem); min-height: 210px; }
@@ -171,8 +171,7 @@ figcaption { display: flex; align-items: center; justify-content: space-between;
 .plan-picker label, .day-picker, .sort { display: block; font-size: .8rem; font-weight: 750; }
 select { display: block; width: 100%; min-height: 44px; margin-top: .4rem; padding: .45rem .65rem; color: var(--ink); background: white; border: 1px solid #9dbbd2; border-radius: 8px; font: inherit; }
 .plan-picker .picker-total { margin: 0; font-size: 1.45rem; white-space: nowrap; }
-.schedule-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .7fr); align-items: start; gap: 1.35rem; }
-.schedule-content { display: grid; gap: 1.2rem; }
+.schedule-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; }
 .schedule-card { padding: clamp(1rem, 3vw, 1.8rem); }
 .schedule-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 1rem; }
 .schedule-card .open-status { color: #315572; background: #deecf8; font-size: .84rem; font-weight: 760; border-radius: 99px; padding: .32rem .65rem; }
@@ -184,8 +183,6 @@ select { display: block; width: 100%; min-height: 44px; margin-top: .4rem; paddi
 .day-picker { max-width: 12rem; margin-top: 1rem; }
 .time-list { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: .9rem 0 0; list-style: none; }
 .time-list li { display: inline-flex; flex-wrap: nowrap; justify-content: center; gap: .24rem; background: #dceefa; color: #12456e; border-radius: 7px; padding: .52rem .6rem; font-size: .87rem; font-variant-numeric: tabular-nums; font-weight: 760; }
-.poster { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
-.poster img { width: 100%; height: auto; }
 .catalog-controls { grid-template-columns: minmax(0, 1fr) minmax(8rem, 13rem) minmax(8rem, 11rem); gap: .55rem 1rem; }
 .catalog-feedback { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .3rem .7rem; color: var(--muted); font-size: .85rem; }
 .catalog-feedback .text-button { font-size: .85rem; }
@@ -204,7 +201,6 @@ select { display: block; width: 100%; min-height: 44px; margin-top: .4rem; paddi
 
 @media (max-width: 760px) {
   .hero-grid, .schedule-grid { grid-template-columns: 1fr; }
-  .poster { max-width: 360px; }
 }
 
 @media (max-width: 520px) {
