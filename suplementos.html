@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explorá el catálogo Dragon Pharma de 1001 Concept Gym.">
+  <meta name="description" content="Catálogo Dragon Pharma de proteínas, creatinas, preentrenos y snacks de 1001 Concept Gym.">
   <meta name="theme-color" content="#0e223e">
   <meta property="og:title" content="Suplementos | 1001 Concept Gym">
-  <meta property="og:description" content="Explorá el catálogo Dragon Pharma de 1001 Concept Gym.">
+  <meta property="og:description" content="Catálogo Dragon Pharma de proteínas, creatinas, preentrenos y snacks de 1001 Concept Gym.">
   <meta property="og:url" content="https://miguelrtx.github.io/gym-RT/suplementos.html">
   <meta property="og:type" content="website">
   <title>Suplementos | 1001 Concept Gym</title>
@@ -25,67 +25,260 @@
       <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false" hidden>Menú</button>
       <nav id="menu" class="site-nav" aria-label="Navegación principal">
         <a href="index.html">Inicio</a>
-        <a href="gimnasio.html">Gimnasio</a>
+        <a href="planes.html">Planes y precios</a>
+        <a href="clases.html">Clases y Horarios</a>
         <a href="suplementos.html" aria-current="page">Suplementos</a>
-        <a href="contacto.html">Contacto</a>
+        <a href="contacto.html">Contactos</a>
       </nav>
     </div>
   </header>
   <main id="contenido" tabindex="-1">
     <section class="wrap section">
-      <p class="eyebrow">Catálogo de suplementos</p>
+      <p class="eyebrow">Suplementos</p>
       <h1>Dragon <span>Pharma.</span></h1>
-      <p class="lead">Explorá los productos y consultá sus fichas oficiales.</p>
+      <p class="lead">Explorá el catálogo y consultá precios y disponibilidad con el gimnasio.</p>
       <div class="catalog-controls" hidden>
         <fieldset class="filters">
-          <legend>Filtrar por categoría</legend>
+          <legend>Categorías</legend>
           <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
-          <button type="button" data-filter="proteina" aria-pressed="false">Proteína</button>
-          <button type="button" data-filter="creatina" aria-pressed="false">Creatina</button>
-          <button type="button" data-filter="preentreno" aria-pressed="false">Preentreno</button>
+          <button type="button" data-filter="proteina" aria-pressed="false">Proteínas</button>
+          <button type="button" data-filter="creatina" aria-pressed="false">Creatinas</button>
+          <button type="button" data-filter="preentreno" aria-pressed="false">Preentrenos</button>
+          <button type="button" data-filter="snacks" aria-pressed="false">Snacks y alimentos</button>
         </fieldset>
         <label class="search">Buscar producto
-          <input type="search" id="product-search" placeholder="Ej. IsoPhorm">
+          <input type="search" id="product-search" placeholder="Ej. IsoPhorm o whey">
         </label>
-        <p id="catalog-status" role="status" class="catalog-status"></p>
+        <label class="sort">Ordenar
+          <select id="product-sort">
+            <option value="default">Por categoría</option>
+            <option value="az">Nombre A–Z</option>
+            <option value="za">Nombre Z–A</option>
+          </select>
+        </label>
+        <div class="catalog-feedback">
+          <p id="catalog-status" role="status"></p>
+          <button type="button" class="text-button" id="clear-filters">Limpiar filtros</button>
+        </div>
       </div>
       <div class="three-grid" id="productos">
-        <article class="card product" data-category="proteina">
-          <div class="product-photo"><img src="assets/isophorm.webp" width="177" height="302" alt="Envase de IsoPhorm"></div>
+        <article class="card product" data-category="proteina" data-name="IsoPhorm · Apple Pie">
+          <div class="product-photo"><img src="https://cdn.shopify.com/s/files/1/0009/3401/9129/files/Render_IsoPhorm-25-apple-pie_1.png?v=1784214302&amp;width=420" width="420" height="420" alt="Envase de IsoPhorm · Apple Pie" loading="lazy" decoding="async"></div>
           <div class="product-body">
             <p class="tag">Proteína</p>
             <h2>IsoPhorm</h2>
-            <p>Aislado de proteína de suero.</p>
-            <a class="button button-outline" href="https://dragonpharmalabs.com/products/isophorm" aria-label="Ver ficha oficial de IsoPhorm">Ver ficha oficial <span aria-hidden="true">↗</span></a>
+            <p class="product-flavor">Apple Pie</p>
+            <p class="product-description">Aislado de proteína de suero.</p>
+            <div class="product-actions">
+              <a class="button button-outline" href="https://dragonpharmalabs.com/products/isophorm?variant=53558181200235" aria-label="Ver ficha oficial de IsoPhorm · Apple Pie">Ver ficha <span aria-hidden="true">↗</span></a>
+              <a class="text-button" href="https://wa.me/59162001326?text=Hola%2C+quisiera+consultar+disponibilidad+y+precio+de+IsoPhorm+%C2%B7+Apple+Pie+en+1001+Concept+Gym." aria-label="Consultar IsoPhorm · Apple Pie por WhatsApp">Consultar</a>
+            </div>
           </div>
         </article>
-        <article class="card product" data-category="creatina">
-          <div class="product-photo"><img src="assets/creatina.webp" width="277" height="302" alt="Envase de Creatine Monohydrate"></div>
+        <article class="card product" data-category="proteina" data-name="IsoPhorm · Vanilla Soft Serve">
+          <div class="product-photo"><img src="https://cdn.shopify.com/s/files/1/0009/3401/9129/files/850077324000_Render_IsoPhorm_2lbs_Vanilla_Soft_Serve_V2_1.png?v=1761321238&amp;width=420" width="420" height="420" alt="Envase de IsoPhorm · Vanilla Soft Serve" loading="lazy" decoding="async"></div>
+          <div class="product-body">
+            <p class="tag">Proteína</p>
+            <h2>IsoPhorm</h2>
+            <p class="product-flavor">Vanilla Soft Serve</p>
+            <p class="product-description">Aislado de proteína de suero con sabor a vainilla.</p>
+            <div class="product-actions">
+              <a class="button button-outline" href="https://dragonpharmalabs.com/products/isophorm?variant=52159720980843" aria-label="Ver ficha oficial de IsoPhorm · Vanilla Soft Serve">Ver ficha <span aria-hidden="true">↗</span></a>
+              <a class="text-button" href="https://wa.me/59162001326?text=Hola%2C+quisiera+consultar+disponibilidad+y+precio+de+IsoPhorm+%C2%B7+Vanilla+Soft+Serve+en+1001+Concept+Gym." aria-label="Consultar IsoPhorm · Vanilla Soft Serve por WhatsApp">Consultar</a>
+            </div>
+          </div>
+        </article>
+        <article class="card product" data-category="proteina" data-name="WheyPhorm · Leche Condensada">
+          <div class="product-photo"><img src="https://cdn.shopify.com/s/files/1/0009/3401/9129/files/Render_WheyPhorm-25-leche-condensada.png?v=1784208453&amp;width=420" width="420" height="420" alt="Envase de WheyPhorm · Leche Condensada" loading="lazy" decoding="async"></div>
+          <div class="product-body">
+            <p class="tag">Proteína</p>
+            <h2>WheyPhorm</h2>
+            <p class="product-flavor">Leche Condensada</p>
+            <p class="product-description">Proteína concentrada de suero.</p>
+            <div class="product-actions">
+              <a class="button button-outline" href="https://dragonpharmalabs.com/products/wheyphorm?variant=53558395994475" aria-label="Ver ficha oficial de WheyPhorm · Leche Condensada">Ver ficha <span aria-hidden="true">↗</span></a>
+              <a class="text-button" href="https://wa.me/59162001326?text=Hola%2C+quisiera+consultar+disponibilidad+y+precio+de+WheyPhorm+%C2%B7+Leche+Condensada+en+1001+Concept+Gym." aria-label="Consultar WheyPhorm · Leche Condensada por WhatsApp">Consultar</a>
+            </div>
+          </div>
+        </article>
+        <article class="card product" data-category="proteina" data-name="WheyPhorm · Double Chocolate Brownie">
+          <div class="product-photo"><img src="https://cdn.shopify.com/s/files/1/0009/3401/9129/files/850077324703_Render_WheyPhorm-25-Double-Chocolate-Brownie_V3_1.png?v=1787836072&amp;width=420" width="420" height="420" alt="Envase de WheyPhorm · Double Chocolate Brownie" loading="lazy" decoding="async"></div>
+          <div class="product-body">
+            <p class="tag">Proteína</p>
+            <h2>WheyPhorm</h2>
+            <p class="product-flavor">Double Chocolate Brownie</p>
+            <p class="product-description">Proteína concentrada de suero con sabor a brownie.</p>
+            <div class="product-actions">
+              <a class="button button-outline" href="https://dragonpharmalabs.com/products/wheyphorm?variant=53775082914155" aria-label="Ver ficha oficial de WheyPhorm · Double Chocolate Brownie">Ver ficha <span aria-hidden="true">↗</span></a>
+              <a class="text-button" href="https://wa.me/59162001326?text=Hola%2C+quisiera+consultar+disponibilidad+y+precio+de+WheyPhorm+%C2%B7+Double+Chocolate+Brownie+en+1001+Concept+Gym." aria-label="Consultar WheyPhorm · Double Chocolate Brownie por WhatsApp">Consultar</a>
+            </div>
+          </div>
+        </article>
+        <article class="card product" data-category="creatina" data-name="Creatine Monohydrate">
+          <div class="product-photo"><img src="https://cdn.shopify.com/s/files/1/0009/3401/9129/files/creatine-30serv_1.png?v=1787922926&amp;width=420" width="420" height="420" alt="Envase de Creatine Monohydrate" loading="lazy" decoding="async"></div>
           <div class="product-body">
             <p class="tag">Creatina</p>
             <h2>Creatine Monohydrate</h2>
-            <p>Creatina monohidratada en polvo.</p>
-            <a class="button button-outline" href="https://dragonpharmalabs.com/products/creatine-monohydrate" aria-label="Ver ficha oficial de Creatine Monohydrate">Ver ficha oficial <span aria-hidden="true">↗</span></a>
+
+            <p class="product-description">Creatina monohidratada en polvo.</p>
+            <div class="product-actions">
+              <a class="button button-outline" href="https://dragonpharmalabs.com/products/creatine-monohydrate" aria-label="Ver ficha oficial de Creatine Monohydrate">Ver ficha <span aria-hidden="true">↗</span></a>
+              <a class="text-button" href="https://wa.me/59162001326?text=Hola%2C+quisiera+consultar+disponibilidad+y+precio+de+Creatine+Monohydrate+en+1001+Concept+Gym." aria-label="Consultar Creatine Monohydrate por WhatsApp">Consultar</a>
+            </div>
           </div>
         </article>
-        <article class="card product" data-category="preentreno">
-          <div class="product-photo"><img src="assets/mr-veinz.webp" width="276" height="302" alt="Envase de Mr. Veinz"></div>
+        <article class="card product" data-category="creatina" data-name="Flavored Creatine Monohydrate">
+          <div class="product-photo"><img src="https://cdn.shopify.com/s/files/1/0009/3401/9129/files/850066022245_Render_Creatine-Flavored-300g-Cotton-Candy_V2_1.png?v=1789492140&amp;width=420" width="420" height="420" alt="Envase de Flavored Creatine Monohydrate" loading="lazy" decoding="async"></div>
+          <div class="product-body">
+            <p class="tag">Creatina</p>
+            <h2>Flavored Creatine Monohydrate</h2>
+
+            <p class="product-description">Creatina monohidratada con sabor.</p>
+            <div class="product-actions">
+              <a class="button button-outline" href="https://dragonpharmalabs.com/products/flavored-creatine-monohydrate" aria-label="Ver ficha oficial de Flavored Creatine Monohydrate">Ver ficha <span aria-hidden="true">↗</span></a>
+              <a class="text-button" href="https://wa.me/59162001326?text=Hola%2C+quisiera+consultar+disponibilidad+y+precio+de+Flavored+Creatine+Monohydrate+en+1001+Concept+Gym." aria-label="Consultar Flavored Creatine Monohydrate por WhatsApp">Consultar</a>
+            </div>
+          </div>
+        </article>
+        <article class="card product" data-category="creatina" data-name="ATP Force">
+          <div class="product-photo"><img src="https://cdn.shopify.com/s/files/1/0009/3401/9129/files/RENDERS-600X600-2023_0004_atp-force-v2-grape-front.png?v=1697047885&amp;width=420" width="420" height="420" alt="Envase de ATP Force" loading="lazy" decoding="async"></div>
+          <div class="product-body">
+            <p class="tag">Creatina</p>
+            <h2>ATP Force</h2>
+
+            <p class="product-description">Fórmula de creatina ATP Force.</p>
+            <div class="product-actions">
+              <a class="button button-outline" href="https://dragonpharmalabs.com/products/atp-force" aria-label="Ver ficha oficial de ATP Force">Ver ficha <span aria-hidden="true">↗</span></a>
+              <a class="text-button" href="https://wa.me/59162001326?text=Hola%2C+quisiera+consultar+disponibilidad+y+precio+de+ATP+Force+en+1001+Concept+Gym." aria-label="Consultar ATP Force por WhatsApp">Consultar</a>
+            </div>
+          </div>
+        </article>
+        <article class="card product" data-category="preentreno" data-name="Mr. Veinz">
+          <div class="product-photo"><img src="https://cdn.shopify.com/s/files/1/0009/3401/9129/files/850066022160_Render_Mr-Veinz-40-20-Jacked-Grape_V2_1.png?v=1791322100&amp;width=420" width="420" height="420" alt="Envase de Mr. Veinz" loading="lazy" decoding="async"></div>
           <div class="product-body">
             <p class="tag">Preentreno</p>
             <h2>Mr. Veinz</h2>
-            <p>Preentreno sin estimulantes.</p>
-            <a class="button button-outline" href="https://dragonpharmalabs.com/products/mr-veinz" aria-label="Ver ficha oficial de Mr. Veinz">Ver ficha oficial <span aria-hidden="true">↗</span></a>
+
+            <p class="product-description">Preentreno sin estimulantes.</p>
+            <div class="product-actions">
+              <a class="button button-outline" href="https://dragonpharmalabs.com/products/mr-veinz" aria-label="Ver ficha oficial de Mr. Veinz">Ver ficha <span aria-hidden="true">↗</span></a>
+              <a class="text-button" href="https://wa.me/59162001326?text=Hola%2C+quisiera+consultar+disponibilidad+y+precio+de+Mr.+Veinz+en+1001+Concept+Gym." aria-label="Consultar Mr. Veinz por WhatsApp">Consultar</a>
+            </div>
+          </div>
+        </article>
+        <article class="card product" data-category="preentreno" data-name="Juicy Pump">
+          <div class="product-photo"><img src="https://cdn.shopify.com/s/files/1/0009/3401/9129/files/renders_site_mangonada2.png?v=1790009375&amp;width=420" width="420" height="420" alt="Envase de Juicy Pump" loading="lazy" decoding="async"></div>
+          <div class="product-body">
+            <p class="tag">Preentreno</p>
+            <h2>Juicy Pump</h2>
+
+            <p class="product-description">Preentreno líquido sin estimulantes.</p>
+            <div class="product-actions">
+              <a class="button button-outline" href="https://dragonpharmalabs.com/products/juicy-pump" aria-label="Ver ficha oficial de Juicy Pump">Ver ficha <span aria-hidden="true">↗</span></a>
+              <a class="text-button" href="https://wa.me/59162001326?text=Hola%2C+quisiera+consultar+disponibilidad+y+precio+de+Juicy+Pump+en+1001+Concept+Gym." aria-label="Consultar Juicy Pump por WhatsApp">Consultar</a>
+            </div>
+          </div>
+        </article>
+        <article class="card product" data-category="preentreno" data-name="Venom">
+          <div class="product-photo"><img src="https://cdn.shopify.com/s/files/1/0009/3401/9129/files/850077324956_Render_Venom-20-Pepino-Limon_V2_1_716285bd-5563-4813-ab6f-70772e8692e3.png?v=1789159918&amp;width=420" width="420" height="420" alt="Envase de Venom" loading="lazy" decoding="async"></div>
+          <div class="product-body">
+            <p class="tag">Preentreno</p>
+            <h2>Venom</h2>
+
+            <p class="product-description">Preentreno con cafeína.</p>
+            <div class="product-actions">
+              <a class="button button-outline" href="https://dragonpharmalabs.com/products/venom-extremely-potent-pre-workout" aria-label="Ver ficha oficial de Venom">Ver ficha <span aria-hidden="true">↗</span></a>
+              <a class="text-button" href="https://wa.me/59162001326?text=Hola%2C+quisiera+consultar+disponibilidad+y+precio+de+Venom+en+1001+Concept+Gym." aria-label="Consultar Venom por WhatsApp">Consultar</a>
+            </div>
+          </div>
+        </article>
+        <article class="card product" data-category="preentreno" data-name="Venom Essential">
+          <div class="product-photo"><img src="https://cdn.shopify.com/s/files/1/0009/3401/9129/files/850077324352_Mockup_Venom-essential-30-Manic-Mango_1_0d20cda8-8231-4de3-84db-b57543e73ea7.png?v=1775755141&amp;width=420" width="420" height="420" alt="Envase de Venom Essential" loading="lazy" decoding="async"></div>
+          <div class="product-body">
+            <p class="tag">Preentreno</p>
+            <h2>Venom Essential</h2>
+
+            <p class="product-description">Preentreno de la línea Venom.</p>
+            <div class="product-actions">
+              <a class="button button-outline" href="https://dragonpharmalabs.com/products/venom-essential" aria-label="Ver ficha oficial de Venom Essential">Ver ficha <span aria-hidden="true">↗</span></a>
+              <a class="text-button" href="https://wa.me/59162001326?text=Hola%2C+quisiera+consultar+disponibilidad+y+precio+de+Venom+Essential+en+1001+Concept+Gym." aria-label="Consultar Venom Essential por WhatsApp">Consultar</a>
+            </div>
+          </div>
+        </article>
+        <article class="card product" data-category="preentreno" data-name="Venom Inferno">
+          <div class="product-photo"><img src="https://cdn.shopify.com/s/files/1/0009/3401/9129/files/850086720213_Render_Venom-Inferno-20serv-Tamarindo-Chamoy_V1_1_3954dff9-c2aa-4a46-acf0-8d7fb7d2daf5.png?v=1793112945&amp;width=420" width="420" height="420" alt="Envase de Venom Inferno" loading="lazy" decoding="async"></div>
+          <div class="product-body">
+            <p class="tag">Preentreno</p>
+            <h2>Venom Inferno</h2>
+
+            <p class="product-description">Preentreno de la línea Venom.</p>
+            <div class="product-actions">
+              <a class="button button-outline" href="https://dragonpharmalabs.com/products/venom-inferno" aria-label="Ver ficha oficial de Venom Inferno">Ver ficha <span aria-hidden="true">↗</span></a>
+              <a class="text-button" href="https://wa.me/59162001326?text=Hola%2C+quisiera+consultar+disponibilidad+y+precio+de+Venom+Inferno+en+1001+Concept+Gym." aria-label="Consultar Venom Inferno por WhatsApp">Consultar</a>
+            </div>
+          </div>
+        </article>
+        <article class="card product" data-category="snacks" data-name="Creamy Rice Cereal · Leche Condensada">
+          <div class="product-photo"><img src="https://cdn.shopify.com/s/files/1/0009/3401/9129/files/850077324642_LBL_Creamy-Rice-Cereal-25-Leche-Condensada_V2_1_RENDER.png?v=1786732077&amp;width=420" width="420" height="420" alt="Envase de Creamy Rice Cereal · Leche Condensada" loading="lazy" decoding="async"></div>
+          <div class="product-body">
+            <p class="tag">Snacks y alimentos</p>
+            <h2>Creamy Rice Cereal</h2>
+            <p class="product-flavor">Leche Condensada</p>
+            <p class="product-description">Cereal cremoso de arroz.</p>
+            <div class="product-actions">
+              <a class="button button-outline" href="https://dragonpharmalabs.com/products/creamy-rice-cereal?variant=53733262950763" aria-label="Ver ficha oficial de Creamy Rice Cereal · Leche Condensada">Ver ficha <span aria-hidden="true">↗</span></a>
+              <a class="text-button" href="https://wa.me/59162001326?text=Hola%2C+quisiera+consultar+disponibilidad+y+precio+de+Creamy+Rice+Cereal+%C2%B7+Leche+Condensada+en+1001+Concept+Gym." aria-label="Consultar Creamy Rice Cereal · Leche Condensada por WhatsApp">Consultar</a>
+            </div>
+          </div>
+        </article>
+        <article class="card product" data-category="snacks" data-name="Creamy Rice Cereal · Cinnamon Roll">
+          <div class="product-photo"><img src="https://cdn.shopify.com/s/files/1/0009/3401/9129/files/850086720091_Render_Creamy-Rice-Cereal-25-Cinnamon-Roll_V2_1.png?v=1789157682&amp;width=420" width="420" height="420" alt="Envase de Creamy Rice Cereal · Cinnamon Roll" loading="lazy" decoding="async"></div>
+          <div class="product-body">
+            <p class="tag">Snacks y alimentos</p>
+            <h2>Creamy Rice Cereal</h2>
+            <p class="product-flavor">Cinnamon Roll</p>
+            <p class="product-description">Cereal cremoso de arroz con sabor a rollo de canela.</p>
+            <div class="product-actions">
+              <a class="button button-outline" href="https://dragonpharmalabs.com/products/creamy-rice-cereal?variant=53839967093099" aria-label="Ver ficha oficial de Creamy Rice Cereal · Cinnamon Roll">Ver ficha <span aria-hidden="true">↗</span></a>
+              <a class="text-button" href="https://wa.me/59162001326?text=Hola%2C+quisiera+consultar+disponibilidad+y+precio+de+Creamy+Rice+Cereal+%C2%B7+Cinnamon+Roll+en+1001+Concept+Gym." aria-label="Consultar Creamy Rice Cereal · Cinnamon Roll por WhatsApp">Consultar</a>
+            </div>
+          </div>
+        </article>
+        <article class="card product" data-category="snacks" data-name="Dulce de Leche Syrup">
+          <div class="product-photo"><img src="https://cdn.shopify.com/s/files/1/0009/3401/9129/files/600x600-dragon-dips-dulce-leche00.png?v=1794232652&amp;width=420" width="420" height="420" alt="Envase de Dulce de Leche Syrup" loading="lazy" decoding="async"></div>
+          <div class="product-body">
+            <p class="tag">Snacks y alimentos</p>
+            <h2>Dulce de Leche Syrup</h2>
+
+            <p class="product-description">Sirope para acompañar tus snacks.</p>
+            <div class="product-actions">
+              <a class="button button-outline" href="https://dragonpharmalabs.com/products/dulce-de-leche-syrup" aria-label="Ver ficha oficial de Dulce de Leche Syrup">Ver ficha <span aria-hidden="true">↗</span></a>
+              <a class="text-button" href="https://wa.me/59162001326?text=Hola%2C+quisiera+consultar+disponibilidad+y+precio+de+Dulce+de+Leche+Syrup+en+1001+Concept+Gym." aria-label="Consultar Dulce de Leche Syrup por WhatsApp">Consultar</a>
+            </div>
+          </div>
+        </article>
+        <article class="card product" data-category="snacks" data-name="Cookies and Cream Syrup">
+          <div class="product-photo"><img src="https://cdn.shopify.com/s/files/1/0009/3401/9129/files/850066022450_Render_Dragon_Dips_Cookies_and_Cream_Syrup_1_2.png?v=1794233735&amp;width=420" width="420" height="420" alt="Envase de Cookies and Cream Syrup" loading="lazy" decoding="async"></div>
+          <div class="product-body">
+            <p class="tag">Snacks y alimentos</p>
+            <h2>Cookies and Cream Syrup</h2>
+
+            <p class="product-description">Sirope sabor galletas con crema.</p>
+            <div class="product-actions">
+              <a class="button button-outline" href="https://dragonpharmalabs.com/products/cookies-and-cream-syrup" aria-label="Ver ficha oficial de Cookies and Cream Syrup">Ver ficha <span aria-hidden="true">↗</span></a>
+              <a class="text-button" href="https://wa.me/59162001326?text=Hola%2C+quisiera+consultar+disponibilidad+y+precio+de+Cookies+and+Cream+Syrup+en+1001+Concept+Gym." aria-label="Consultar Cookies and Cream Syrup por WhatsApp">Consultar</a>
+            </div>
           </div>
         </article>
       </div>
-      <p class="credit sources">Imágenes y fichas de <a href="https://dragonpharmalabs.com/collections/supplements">Dragon Pharma</a>.</p>
+      <p class="credit sources">Imágenes y fichas de <a href="https://dragonpharmalabs.com/collections/all">Dragon Pharma</a>.</p>
     </section>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <strong>1001 Concept Gym</strong>
       <span>Santa Cruz de la Sierra, Bolivia</span>
-      <a href="contacto.html">Contacto</a>
+      <a href="contacto.html">Contactos</a>
     </div>
   </footer>
 </body>
