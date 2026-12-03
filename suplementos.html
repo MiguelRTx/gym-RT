@@ -4,8 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Explorá el catálogo Dragon Pharma de 1001 Concept Gym.">
-  <meta name="theme-color" content="#142b4e">
+  <meta name="theme-color" content="#0e223e">
+  <meta property="og:title" content="Suplementos | 1001 Concept Gym">
+  <meta property="og:description" content="Explorá el catálogo Dragon Pharma de 1001 Concept Gym.">
+  <meta property="og:url" content="https://miguelrtx.github.io/gym-RT/suplementos.html">
+  <meta property="og:type" content="website">
   <title>Suplementos | 1001 Concept Gym</title>
+  <link rel="canonical" href="https://miguelrtx.github.io/gym-RT/suplementos.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
@@ -18,51 +24,62 @@
       </a>
       <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false" hidden>Menú</button>
       <nav id="menu" class="site-nav" aria-label="Navegación principal">
-      <a href="index.html">Inicio</a>
-      <a href="gimnasio.html">Gimnasio</a>
-      <a href="suplementos.html" aria-current="page">Suplementos</a>
-      <a href="contacto.html">Contacto</a>
+        <a href="index.html">Inicio</a>
+        <a href="gimnasio.html">Gimnasio</a>
+        <a href="suplementos.html" aria-current="page">Suplementos</a>
+        <a href="contacto.html">Contacto</a>
       </nav>
     </div>
   </header>
-  <main id="contenido">
-<section class="wrap section">
-  <p class="eyebrow">Catálogo de suplementos</p>
-  <div class="catalog-heading">
-    <h1>Dragon <span>Pharma.</span></h1>
-    <p>Explorá tres productos de la marca y consultá sus fichas oficiales.</p>
-  </div>
-  <div class="three-grid">
-    <article class="card product">
-      <div class="product-photo"><img src="assets/isophorm.webp" width="177" height="302" alt="Envase de IsoPhorm"></div>
-      <div class="product-body">
-        <p class="tag">Proteína</p>
-        <h2>IsoPhorm</h2>
-        <p>Aislado de proteína de suero.</p>
-        <a class="button button-outline" href="https://dragonpharmalabs.com/products/isophorm" aria-label="Ver ficha oficial de IsoPhorm">Ver ficha oficial</a>
+  <main id="contenido" tabindex="-1">
+    <section class="wrap section">
+      <p class="eyebrow">Catálogo de suplementos</p>
+      <h1>Dragon <span>Pharma.</span></h1>
+      <p class="lead">Explorá los productos y consultá sus fichas oficiales.</p>
+      <div class="catalog-controls" hidden>
+        <fieldset class="filters">
+          <legend>Filtrar por categoría</legend>
+          <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-filter="proteina" aria-pressed="false">Proteína</button>
+          <button type="button" data-filter="creatina" aria-pressed="false">Creatina</button>
+          <button type="button" data-filter="preentreno" aria-pressed="false">Preentreno</button>
+        </fieldset>
+        <label class="search">Buscar producto
+          <input type="search" id="product-search" placeholder="Ej. IsoPhorm">
+        </label>
+        <p id="catalog-status" role="status" class="catalog-status"></p>
       </div>
-    </article>
-    <article class="card product">
-      <div class="product-photo"><img src="assets/creatina.webp" width="277" height="302" alt="Envase de Creatine Monohydrate"></div>
-      <div class="product-body">
-        <p class="tag">Creatina</p>
-        <h2>Creatine Monohydrate</h2>
-        <p>Creatina monohidratada en polvo.</p>
-        <a class="button button-outline" href="https://dragonpharmalabs.com/products/creatine-monohydrate" aria-label="Ver ficha oficial de Creatine Monohydrate">Ver ficha oficial</a>
+      <div class="three-grid" id="productos">
+        <article class="card product" data-category="proteina">
+          <div class="product-photo"><img src="assets/isophorm.webp" width="177" height="302" alt="Envase de IsoPhorm"></div>
+          <div class="product-body">
+            <p class="tag">Proteína</p>
+            <h2>IsoPhorm</h2>
+            <p>Aislado de proteína de suero.</p>
+            <a class="button button-outline" href="https://dragonpharmalabs.com/products/isophorm" aria-label="Ver ficha oficial de IsoPhorm">Ver ficha oficial <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="card product" data-category="creatina">
+          <div class="product-photo"><img src="assets/creatina.webp" width="277" height="302" alt="Envase de Creatine Monohydrate"></div>
+          <div class="product-body">
+            <p class="tag">Creatina</p>
+            <h2>Creatine Monohydrate</h2>
+            <p>Creatina monohidratada en polvo.</p>
+            <a class="button button-outline" href="https://dragonpharmalabs.com/products/creatine-monohydrate" aria-label="Ver ficha oficial de Creatine Monohydrate">Ver ficha oficial <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="card product" data-category="preentreno">
+          <div class="product-photo"><img src="assets/mr-veinz.webp" width="276" height="302" alt="Envase de Mr. Veinz"></div>
+          <div class="product-body">
+            <p class="tag">Preentreno</p>
+            <h2>Mr. Veinz</h2>
+            <p>Preentreno sin estimulantes.</p>
+            <a class="button button-outline" href="https://dragonpharmalabs.com/products/mr-veinz" aria-label="Ver ficha oficial de Mr. Veinz">Ver ficha oficial <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
       </div>
-    </article>
-    <article class="card product">
-      <div class="product-photo"><img src="assets/mr-veinz.webp" width="276" height="302" alt="Envase de Mr. Veinz"></div>
-      <div class="product-body">
-        <p class="tag">Preentreno</p>
-        <h2>Mr. Veinz</h2>
-        <p>Preentreno sin estimulantes.</p>
-        <a class="button button-outline" href="https://dragonpharmalabs.com/products/mr-veinz" aria-label="Ver ficha oficial de Mr. Veinz">Ver ficha oficial</a>
-      </div>
-    </article>
-  </div>
-  <p class="credit catalog-credit">Imágenes y fichas de <a href="https://dragonpharmalabs.com/collections/supplements">Dragon Pharma</a>.</p>
-</section>
+      <p class="credit sources">Imágenes y fichas de <a href="https://dragonpharmalabs.com/collections/supplements">Dragon Pharma</a>.</p>
+    </section>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">
